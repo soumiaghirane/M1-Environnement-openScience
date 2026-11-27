@@ -1,16 +1,23 @@
-# M1-Environnement-openScience
-Analyse des donnees meteorologiques 
 # M1-Environnement-OpenScience
 
-## Nom du projet
+## Objectif du projet
 Analyse des données météorologiques.
 
-## Noms des étudiants
-- GHIRANE SOUMIA
-- BELARIBI SARA 
+## Données
+Le jeu de données contient :
+- Date
+- Temperature
+- Precipitation
 
-## Thème environnemental
-Étude des données météorologiques.
+## Outils utilisés
+- Python
+- Jupyter Notebook
+- Pandas
+- Matplotlib
+- GitHub
 
-## Objectif de l'analyse
-Analyser les températures et les précipitations afin d'étudier les variations météorologiques.
+## Méthode
+Calcul des moyennes, minimums, maximums et précipitations totales, avec des représentations graphiques.
+
+## Reproduire l'analyse
+Ouvrir le notebook analyse_meteo.ipynb et exécuter les cellules dans l'ordre.
